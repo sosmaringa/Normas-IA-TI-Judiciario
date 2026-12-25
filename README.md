@@ -14,4 +14,6 @@ Monitoramento diário iniciado em 25/12/2026. As normas encontradas são publica
 
 Institui a Estratégia Nacional de Governança Digital e Inovação Tecnológica do Poder Judiciário (ENGI-JUD), ciclo 2027–2032, com vigência a partir de 01/01/2027.
 
-Fonte oficial: https://www.cnj.jus.br/judiciario-tera-nova-estrategia-de-governanca-digital-e-inovacao-tecnologica/
+Notícia oficial do CNJ: https://www.cnj.jus.br/judiciario-tera-nova-estrategia-de-governanca-digital-e-inovacao-tecnologica/
+
+Documento da norma: ainda não publicado no portal de atos do CNJ (verificado em 25/12/2026). O link direto e a leitura em áudio serão incluídos assim que o texto oficial for publicado.
