@@ -12,8 +12,10 @@ Monitoramento diário iniciado em 25/12/2026. As normas encontradas são publica
 
 ### CNJ — Resolução nº 719/2026 (18/12/2026)
 
-Institui a Estratégia Nacional de Governança Digital e Inovação Tecnológica do Poder Judiciário (ENGI-JUD), ciclo 2027–2032, com vigência a partir de 01/01/2027.
+Institui a Estratégia Nacional de Governança Digital e Inovação Tecnológica do Poder Judiciário (ENGI-JUD), ciclo 2027–2032, aprovada na 19ª Sessão Virtual de 2026, com vigência a partir de 01/01/2027. Revoga a Resolução CNJ nº 370/2021, fixa prazo de até 180 dias para adequação dos órgãos e prevê, no art. 25, a GAPTIC (Gratificação Permanente de Atividade de Tecnologia da Informação e Comunicação) com a redação "poderão instituir" — facultativa para os órgãos, sem percentual fixado.
+
+Documento da norma (PDF): https://anastic.org.br/wp-content/uploads/2026/12/Resolucao-CNJ-719-2026.pdf
 
 Notícia oficial do CNJ: https://www.cnj.jus.br/judiciario-tera-nova-estrategia-de-governanca-digital-e-inovacao-tecnologica/
 
-Documento da norma: ainda não publicado no portal de atos do CNJ (verificado em 25/12/2026). O link direto e a leitura em áudio serão incluídos assim que o texto oficial for publicado.
+Leitura integral em áudio: `resolucao-cnj-719-2026.mp3` (1h01min30s), produzida em 25/12/2026.
