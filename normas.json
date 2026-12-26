@@ -31,9 +31,14 @@
       "tipo": "Resolução",
       "titulo": "ENGI-JUD 2027–2032",
       "vigencia": "2027-01-01",
-      "link_documento": null,
-      "documento_status": "ainda nao publicado no portal de atos do CNJ; verificado em 2026-12-25",
-      "audio_status": "pendente: leitura integral sera produzida quando o texto oficial for publicado"
+      "link_documento": "https://anastic.org.br/wp-content/uploads/2026/12/Resolucao-CNJ-719-2026.pdf",
+      "sessao": "19ª Sessão Virtual de 2026",
+      "revoga": "Resolução CNJ nº 370/2021",
+      "prazo_adequacao_dias": 180,
+      "gaptic": "art. 25: os órgãos poderão instituir a GAPTIC (facultativo, sem percentual fixado)",
+      "audio": "resolucao-cnj-719-2026.mp3",
+      "audio_duracao": "1h01min30s",
+      "audio_produzido_em": "2026-12-25"
     }
   ]
 }
